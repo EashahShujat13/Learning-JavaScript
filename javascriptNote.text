@@ -15,7 +15,7 @@ String:
 Boolean:
 Null,Undefine :
 Objects:
-typeof:(tell the type of operand )(typeof null gives object, typeof Math gives output object, typof alert gives output Function .
+typeof:(tell the type of operand )(typeof null gives object, typeof Math gives output object, typof alert gives output Function . type of array gives obj)
 
 Operators :
 + - / * % ** ! == === || && .
